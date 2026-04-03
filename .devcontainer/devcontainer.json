@@ -1,0 +1,14 @@
+{
+  "name": "Gondar Smart Mobility",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:18",
+  "postCreateCommand": "npm install",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "esbenp.prettier-vscode",
+        "dbaeumer.vscode-eslint",
+        "xabikos.ReactSnippets"
+      ]
+    }
+  }
+}
